@@ -1,10 +1,70 @@
-
 {
+  "project": {
+    "name": "Crypto Auto Collector",
+    "goal_eur_month": 1000,
+    "budget_eur_month": 0,
+    "automation_policy": "strict",
+    "notes": "Цель 1 000 EUR/мес — ориентир, не прогноз и не гарантия."
+  },
   "feeds": [
     {
-      "name": "AirdropAlert — Crypto Airdrops",
+      "name": "AirdropAlert — RSS",
       "url": "https://airdropalert.com/feed/rssfeed",
-      "category": "airdrops"
+      "category": "airdrops",
+      "status": "candidate",
+      "automation": "monitor_only"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Faucets — каталог для проверки API",
+      "category": "faucet",
+      "url": "",
+      "status": "needs_review",
+      "automation": "api_only",
+      "requirements": "Добавлять только сервисы с официальной документацией API, где прямо разрешена автоматизация.",
+      "capital_required": "unknown",
+      "payout": "unknown"
+    },
+    {
+      "name": "Staking — мониторинг",
+      "category": "staking",
+      "url": "https://ethereum.org/staking/",
+      "status": "reference",
+      "automation": "read_only_monitoring",
+      "requirements": "Требует собственных монет и несёт рыночные, сетевые и контрагентские риски. Не запускать staking автоматически.",
+      "capital_required": "yes",
+      "payout": "variable"
+    },
+    {
+      "name": "Rewards — каталог программ",
+      "category": "rewards",
+      "url": "",
+      "status": "needs_review",
+      "automation": "official_api_or_feed_only",
+      "requirements": "Подключать только официальные API/RSS, разрешающие автоматический доступ. Не выполнять регистрации, клики, CAPTCHA и задания.",
+      "capital_required": "unknown",
+      "payout": "variable"
+    },
+    {
+      "name": "Mining — оценка без запуска",
+      "category": "mining",
+      "url": "",
+      "status": "research_only",
+      "automation": "profitability_monitoring_only",
+      "requirements": "Не использовать GitHub Actions для майнинга. Нужны отдельное оборудование/электричество; при бюджете 0 EUR майнинг не включается.",
+      "capital_required": "usually_yes",
+      "payout": "variable"
+    },
+    {
+      "name": "Testnets — официальные сети и задания",
+      "category": "testnet",
+      "url": "https://ethereum.org/en/developers/docs/networks/",
+      "status": "reference",
+      "automation": "public_info_monitoring_only",
+      "requirements": "Тестовые токены обычно не имеют денежной стоимости. Не автоматизировать транзакции или квесты без явного разрешения.",
+      "capital_required": "usually_no",
+      "payout": "not_guaranteed"
     }
   ]
 }
