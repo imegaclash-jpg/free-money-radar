@@ -1,14 +1,10 @@
+
 {
   "feeds": [
     {
-      "name": "Clickworker Updates (RSS endpoint; verify availability)",
-      "url": "https://www.clickworker.com/feed/",
-      "category": "microtasks"
-    },
-    {
-      "name": "Binance Announcements (RSS endpoint; verify availability)",
-      "url": "https://www.binance.com/en/support/announcement/rss",
-      "category": "crypto"
+      "name": "AirdropAlert — Crypto Airdrops",
+      "url": "https://airdropalert.com/feed/rssfeed",
+      "category": "airdrops"
     }
   ]
 }
