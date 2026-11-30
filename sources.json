@@ -4,67 +4,92 @@
     "goal_eur_month": 1000,
     "budget_eur_month": 0,
     "automation_policy": "strict",
-    "notes": "Цель 1 000 EUR/мес — ориентир, не прогноз и не гарантия."
+    "region": "global_with_country_eligibility_checks",
+    "notes": "Цель 1 000 EUR/мес — ориентир, не прогноз и не гарантия. Доход считается только после фактической выплаты и вычета комиссий."
   },
   "feeds": [
     {
       "name": "AirdropAlert — RSS",
       "url": "https://airdropalert.com/feed/rssfeed",
       "category": "airdrops",
-      "status": "candidate",
-      "automation": "monitor_only"
+      "region": "global",
+      "status": "monitor_only",
+      "automation": "read_public_feed_only",
+      "payout_type": "unverified_until_claimed"
     }
   ],
   "sources": [
     {
-      "name": "Faucets — каталог для проверки API",
-      "category": "faucet",
-      "url": "",
-      "status": "needs_review",
-      "automation": "api_only",
-      "requirements": "Добавлять только сервисы с официальной документацией API, где прямо разрешена автоматизация.",
-      "capital_required": "unknown",
-      "payout": "unknown"
+      "name": "AirdropAlert — каталог и новости airdrop",
+      "category": "airdrops",
+      "url": "https://airdropalert.com/",
+      "status": "monitor_only",
+      "automation": "public_feed_monitoring_only",
+      "requirements": "Публикации — только подсказки для проверки. Каждый проект нужно отдельно проверить на официальный сайт, региональную доступность, правила, сроки и условия получения.",
+      "capital_required": "varies",
+      "payout": "not_confirmed_until_received",
+      "region": "global; eligibility varies by project",
+      "human_action": "often_required"
     },
     {
-      "name": "Staking — мониторинг",
+      "name": "Immunefi — Web3 bug bounty",
+      "category": "bug_bounty",
+      "url": "https://immunefi.com/",
+      "status": "manual_only",
+      "automation": "monitor_program_pages_only",
+      "requirements": "Возможны выплаты за подтверждённые уязвимости. Требуются навыки безопасности, ручная проверка и соблюдение правил конкретной программы; автоматические сканерные отчёты без содержательной проверки не отправлять.",
+      "capital_required": "not_necessarily",
+      "payout": "bounty_if_accepted",
+      "region": "global; check each program restrictions",
+      "human_action": "required"
+    },
+    {
+      "name": "HackerOne — bug bounty",
+      "category": "bug_bounty",
+      "url": "https://www.hackerone.com/",
+      "status": "manual_only",
+      "automation": "monitor_program_pages_only",
+      "requirements": "Вознаграждение зависит от программы и подтверждённой уязвимости. Нужны ручное исследование, проверка находки и соблюдение scope.",
+      "capital_required": "not_necessarily",
+      "payout": "bounty_if_accepted",
+      "region": "global; check each program restrictions",
+      "human_action": "required"
+    },
+    {
+      "name": "Kraken Auto Earn — staking/rewards",
+      "category": "staking_rewards",
+      "url": "https://www.kraken.com/",
+      "status": "not_for_zero_capital_start",
+      "automation": "read_only_monitoring",
+      "requirements": "Нужны собственные подходящие активы и верифицированный аккаунт; доступность и условия зависят от страны и актива. Не считать бесплатным источником при стартовом капитале 0 EUR.",
+      "capital_required": "yes",
+      "payout": "variable; terms_and_asset_risk_apply",
+      "region": "country_and_asset_dependent",
+      "human_action": "account_setup_and_verification"
+    },
+    {
+      "name": "Staking — справочная информация Ethereum",
       "category": "staking",
       "url": "https://ethereum.org/staking/",
-      "status": "reference",
+      "status": "reference_only",
       "automation": "read_only_monitoring",
-      "requirements": "Требует собственных монет и несёт рыночные, сетевые и контрагентские риски. Не запускать staking автоматически.",
+      "requirements": "Стейкинг требует ETH и несёт рыночные, сетевые и операционные риски. Не запускать операции автоматически.",
       "capital_required": "yes",
-      "payout": "variable"
+      "payout": "variable",
+      "region": "global",
+      "human_action": "wallet_and_capital_required"
     },
     {
-      "name": "Rewards — каталог программ",
-      "category": "rewards",
-      "url": "",
-      "status": "needs_review",
-      "automation": "official_api_or_feed_only",
-      "requirements": "Подключать только официальные API/RSS, разрешающие автоматический доступ. Не выполнять регистрации, клики, CAPTCHA и задания.",
-      "capital_required": "unknown",
-      "payout": "variable"
-    },
-    {
-      "name": "Mining — оценка без запуска",
-      "category": "mining",
-      "url": "",
-      "status": "research_only",
-      "automation": "profitability_monitoring_only",
-      "requirements": "Не использовать GitHub Actions для майнинга. Нужны отдельное оборудование/электричество; при бюджете 0 EUR майнинг не включается.",
-      "capital_required": "usually_yes",
-      "payout": "variable"
-    },
-    {
-      "name": "Testnets — официальные сети и задания",
+      "name": "Testnets — документация сетей Ethereum",
       "category": "testnet",
       "url": "https://ethereum.org/en/developers/docs/networks/",
-      "status": "reference",
+      "status": "not_income",
       "automation": "public_info_monitoring_only",
-      "requirements": "Тестовые токены обычно не имеют денежной стоимости. Не автоматизировать транзакции или квесты без явного разрешения.",
+      "requirements": "Тестовые токены обычно не имеют денежной стоимости и не включаются в доход. Не автоматизировать транзакции, квесты или CAPTCHA.",
       "capital_required": "usually_no",
-      "payout": "not_guaranteed"
+      "payout": "no_real_value_by_default",
+      "region": "global",
+      "human_action": "varies"
     }
   ]
 }
