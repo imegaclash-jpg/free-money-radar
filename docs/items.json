@@ -998,5 +998,27 @@
     "found": "2026-11-30T00:22:20.904109+00:00",
     "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
     "income_confirmed": false
+  },
+  {
+    "title": "Railgun Staking Rewards",
+    "url": "https://airdropalert.com/airdrops/railgun/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "RAILGUN is a zero-knowledge privacy protocol for confidential onchain payments, trading and DeFi interactions that distributes RAILGUN Staking Rewards to $RAIL holders who participate in its decentralized governance and help secure the protocol. 🪂 Earn $WETH, $DAI & $RAIL Staking Rewards RAILGUN collects a 0.25% fee whenever assets enter or leave its privacy system, directing these fees to its treasury. Every two weeks, 4.2% of eligible treasury balances are distributed as staking rewards in $WETH, $DAI and $RAIL on Ethereum, with individual allocations proportional to each participant's share of active voting power. Stakers can also compound their earnings by restaking $RAIL or converting all reward assets into $RAIL. Separate staking opportunities are available through $RAILPOLY on Polygon and $RAILBSC on BNB Chain, with rewards distributed from their respective treasuries. Both chain-",
+    "found": "2026-12-01T07:41:29.265921+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
+  },
+  {
+    "title": "OKX Rewards",
+    "url": "https://airdropalert.com/airdrops/okx-rewards-december-2026/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "OKX is rolling out new trading competitions, Onchain Earn incentives and exclusive deposit bonuses as part of its December OKX Rewards campaigns. Participants can compete for over $3 million in potential prizes, with extra crypto rewards available to European customers. 🪂 OKX Rewards: Campaigns & Crypto Bonuses The year-end rewards lineup combines trading competitions, additional onchain yield and crypto deposit bonuses, with several campaigns running throughout December. 🏆 $3M+ Year-End Trading Finale: Compete in Spot and derivatives trading for up to 3,053,300 $USDT in prizes, including trading bonuses, APR vouchers and iPhones. Ends December 25. 💰 100,000 $USDT Spark Onchain Earn: Earn up to 6% bonus APR on top of existing Spark protocol rewards on X Layer. Ends January 1, 2027. 📈 100,000 $USDT NVDA Trade to Earn: Trade NVDAUSDT perpetual contracts to share the reward pool, with up to",
+    "found": "2026-12-01T07:41:29.266320+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
   }
 ]
