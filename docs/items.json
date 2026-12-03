@@ -1020,5 +1020,49 @@
     "found": "2026-12-01T07:41:29.266320+00:00",
     "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
     "income_confirmed": false
+  },
+  {
+    "title": "Qyro Labs Airdrop",
+    "url": "https://airdropalert.com/airdrops/qyrolabs-genesis/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "QyroLabs is a Web3 gaming studio rewarding active Base users and early players through the QyroLabs Airdrop. The allocation checker is now live, allowing Base users to check their $QYRO rewards based on previous on-chain activity, without ever having interacted with the platform. 🪂 $QYRO Airdrop for Genesis Players & Base Users QyroLabs has allocated 15 million $ QYRO , representing 30% of its total 50 million token supply, across two separate distributions: • Base Airdrop (5%): 2.5 million $QYRO for active Base ecosystem users. • Genesis Airdrop (25%): 12.5 million $QYRO for Season 01 gaming participants. Base users can qualify based on their previous on-chain activity without a gaming account or XP. The Airdrop Allocation Checker requires only a wallet address, and participants eligible for both distributions can receive both allocations. Registration runs until December 7 , with token",
+    "found": "2026-12-03T07:43:48.897955+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
+  },
+  {
+    "title": "Writ Fi Early Access",
+    "url": "https://airdropalert.com/airdrops/writ-fi-testnet/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "Writ Fi is an onchain Bitcoin options protocol that allows traders to get paid for agreeing to buy $BTC at a lower price or sell it at a higher price. Early participants can collect Writ Fi Points through social quests, testnet activity and referrals, which may count toward a potential airdrop. 🪂 Earn Writ Points Through Testnet Quests & Referrals The Writ Early Access campaign rewards participants with a total of 950 WP across eight base quests, including 100 WP for joining Early Access, 650 WP from social and educational missions, and 200 WP for writing their first $BTC option on the testnet. The referral program rewards participants with 120 WP for each of their first ten qualified referrals. Additional Signal Bonuses range from 50 to 5,000 WP depending on the referred account's 𝕏 follower count, with an extra 75 WP for verified accounts. Accumulated Points determine participants' pos",
+    "found": "2026-12-03T07:43:48.898261+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
+  },
+  {
+    "title": "Montra Airdrop",
+    "url": "https://airdropalert.com/airdrops/montra-markets/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "Montra is a permissionless token launchpad on Elysium where anyone can create a token and make it available for trading in a single transaction. Tokens launch directly into Uniswap v4 pools with permanently locked initial liquidity, eliminating the need for bonding curves or liquidity migrations. Creators can set trading fees and decide how revenue is distributed. The Montra Airdrop allocates 250 million $MONTRA (25% of the token supply) to reward trading, token creation, holding top-ten tokens, liquidity provision and community contributions. The protocol also incorporates a revenue model that uses trading fees to fund $MONTRA buybacks and burns, connecting platform activity to its native token economy. 🪂 Montra Airdrop: Earn Points & $MONTRA Rewards The airdrop rewards both early ecosystem participants and ongoing activity across the launchpad, with 50 million $ MONTRA reserved for eac",
+    "found": "2026-12-03T07:43:48.898623+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
+  },
+  {
+    "title": "Ghostdrive Airdrop",
+    "url": "https://airdropalert.com/airdrops/ghostdrive-testnet/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "Ghostdrive is a private AI and decentralized data network that enables people, businesses and AI agents to securely store, manage and share information. Through the Ghostdrive incentivized testnet, participants can earn Points for contributions to qualify for future $DRIVE airdrops. 🪂 Incentivized Testnet: Earn Points for Future $DRIVE Rewards The incentivized testnet rewards meaningful contributions to Ghostdrive's growing network. Participants can build AI agent blocks, share knowledge, run storage nodes, improve the protocol and participate in community governance. According to the official Points and progression system , verified contributions earn: • Node operation: 10 Points per day of verified uptime. • Bug reports: 50, 200 or 1,000 Points, depending on severity. • Code contributions: 100–500 Points for merged pull requests. • Knowledge contributions: 150 Points upon reaching E5 v",
+    "found": "2026-12-03T07:43:48.898903+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
   }
 ]
