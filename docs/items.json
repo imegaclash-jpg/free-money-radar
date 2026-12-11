@@ -1163,5 +1163,16 @@
     "found": "2026-12-10T07:07:09.890949+00:00",
     "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
     "income_confirmed": false
+  },
+  {
+    "title": "Zest Protocol Airdrop",
+    "url": "https://airdropalert.com/airdrops/zest-protocol/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "Zest Protocol is a Bitcoin lending platform that lets users borrow $USDC on Ethereum against native $BTC. The Zest Protocol Points program rewards Stacks Market deposits during active seasons and uses points to determine eligibility for seasonal $ZEST airdrop rewards. 🪂 How Points Count Toward the $ZEST Airdrop During an active season, eligible deposits on the Stacks Market earn points based on the value of the assets supplied and how long they stay in the market. Each wallet’s final points help determine how much $ZEST it receives under the rules for that season. Zest has reserved 27.83% of the $ZEST supply for community airdrops and user incentives . Under Zest’s published airdrop allocation methodology, each eligible wallet’s share is proportional to the points it earns after bonuses. The rules cap each wallet’s share at 5% of the airdrop pool and redistribute any excess proportionall",
+    "found": "2026-12-11T07:02:00.969208+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
   }
 ]
