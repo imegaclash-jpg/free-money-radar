@@ -1328,5 +1328,16 @@
     "found": "2026-12-22T06:08:18.752432+00:00",
     "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
     "income_confirmed": false
+  },
+  {
+    "title": "IceRoot Airdrop",
+    "url": "https://airdropalert.com/airdrops/iceroot-testnet/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "IceRoot is a post-quantum Layer 1 blockchain designed to protect digital asset ownership as quantum computing advances, enabling projects to launch, distribute and migrate native digital assets without deploying smart contracts 🔐 🪂 IceRoot Testnet & $ROOT Community Rewards IceRoot launched its public testnet on December 11, 2026, opening participation to regular users, developers and validators. Early contributors can qualify for provisional $ROOT rewards through several programs without purchasing tokens. The native $ROOT token will power transaction fees, validator rewards and voting. The proposed initial supply of 100M ROOT allocates 10% to testnet and launch participation, 10% to ecosystem campaigns, 5% to community and ambassadors, 15% to developers, ◆ Community Rewards: The Community Rewards program has a budget of 50,000 $ROOT , rewarding useful feedback, original content, testing",
+    "found": "2026-12-23T06:07:32.521594+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
   }
 ]
