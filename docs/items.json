@@ -1449,5 +1449,16 @@
     "found": "2026-12-29T06:44:52.218173+00:00",
     "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
     "income_confirmed": false
+  },
+  {
+    "title": "Outcome Rewards",
+    "url": "https://airdropalert.com/airdrops/outcome-rewards/",
+    "source": "AirdropAlert — RSS",
+    "category": "airdrops",
+    "region": "global",
+    "summary": "From sports results to crypto prices and economic decisions, prediction markets turn future expectations into tradable outcomes. Outcome connects these markets to Hyperliquid , giving traders access to multiple market categories through a shared onchain account. 💸 Outcome Rewards: Up to $2M in Season 2 Building on its inaugural $1M liquidity program, Outcome announced up to $2M in additional rewards for Season 2, which began on December 28, 2026. Individual traders can earn daily $USDC payouts by providing liquidity through limit orders. Under the liquidity reward rules , quote rewards can accrue on open orders totaling at least $20 within a market’s qualifying price range, even if they never execute. Balanced buy and sell orders receive greater weight, while executed maker orders can earn additional rewards. Earnings can be tracked on the Rewards dashboard . Each market has its own peri",
+    "found": "2026-12-30T06:11:33.499231+00:00",
+    "status": "Нужно проверить официальный источник, страну, правила и вывод. Выплата не подтверждена.",
+    "income_confirmed": false
   }
 ]
